@@ -1,0 +1,14 @@
+Create Power BI / Tableau dashboard with:
+
+Page 1: Executive Overview
+- Total Visits
+- Forecast Accuracy %
+- Peak Demand Day
+
+Page 2: Demand Forecast
+- Line chart (Actual vs Forecast)
+- Seasonality heatmap (Month vs Visits)
+
+Page 3: Capacity Planning
+- Required Staff = Forecasted Visits / 20
+- Highlight understaffed locations
